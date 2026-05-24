@@ -1,0 +1,4 @@
+scrapy
+dotenv
+scrapeops-scrapy-proxy-sdk
+psycopg2-binary
